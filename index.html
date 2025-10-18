@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>god sanke</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ส่วนหัวคะแนน -->
+  <div class="score-board">
+    <h1> dragonsnake </h1>
+    <p>score <span id="score">0</span></p>
+  </div>
+
+  <!-- กระดานเกม -->
+  <div class="game-container">
+    <!-- ลดขนาดลงให้เห็นในทุกหน้าจอ -->
+    <canvas id="game-board" width="500" height="500"></canvas>
+  </div>
+
+  <!-- ปุ่มเริ่มใหม่ -->
+  <button id="restart-btn">start</button>
+
+  <!-- เชื่อมไฟล์ JS -->
+  <script src="script.js"></script>
+</body>
+</html>

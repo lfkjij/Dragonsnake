@@ -1,0 +1,39 @@
+/* จัดหน้าจอและพื้นหลัง */
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-color: purple;
+  color: white;
+  margin: 0;
+  font-family: "Arial", sans-serif;
+}
+
+.score-board {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+/* กระดานเกม */
+#game-board {
+  background-color: #4b0082;
+  border: 4px solid white;
+}
+
+/* ปุ่มเริ่มใหม่ */
+#restart-btn {
+  margin-top: 15px;
+  padding: 10px 25px;
+  font-size: 16px;
+  background-color: #00bfff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#restart-btn:hover {
+  background-color: #1e90ff;
+}
